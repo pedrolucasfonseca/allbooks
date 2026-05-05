@@ -1,14 +1,8 @@
----
-name: Pull Request
-about: Crie um pull request para contribuir com o projeto
-
----
-
 **Descrição:**
 Uma descrição clara e concisa do que este pull request faz.
 
 **Corrige/Resolve:**
-# (número da issue)
+Closes #
 
 **Mudanças Propostas:**
 Descreva as alterações que você fez.
